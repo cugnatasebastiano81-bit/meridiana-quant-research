@@ -10,17 +10,12 @@ This repository publishes exclusively **methodological reports, aggregate out-of
 
 ## Integrated Three-Pillar Architecture
 
-```mermaid
-flowchart LR
-    P1["Pillar I: Fundamental, Sector &\nPoint-in-Time Macro Intelligence"] --> P2["Pillar II: Gate Governance,\nChallenger Systems & 3 Cost Views"]
-    P1 --> P3["Pillar III: ML Engine, Unsupervised\nRegimes & GPU Deep Learning"]
-    P2 --> P3
-    P3 --> PS["Weekly Paper Shadow Log\n(Forward Validation on Unseen Data)"]
-```
-
-- **Pillar I — Fundamental, Sector & Macroeconomic Intelligence (*Point-in-Time*):** automated daily pipeline with blocking data-integrity gates, immutable dated snapshot archiving, horizon-separated multi-factor scoring (medium/long-term fundamentals vs. short-term swing), balance-sheet/valuation quality filters, corporate-event safeguards (upcoming earnings), and 5-pillar macroeconomic tracking (growth, labor, inflation, yield curve/real rates, USD/commodities) aligned with official publication lags.
-- **Pillar II — Scientific Governance, Shadow Challenger Lab & Real Cost Modeling:** pre-signed experimental *gates* before every test, strict prohibition of retroactive modifications, multi-style shadow challengers (value/quality, momentum, ETF rotation, macro-regime rotation) tracked strictly out-of-sample, and accounting across **three always-separate cost views** (Gross, Net Spread/Slippage, Net Real Commissions with explicit FX conversion).
-- **Pillar III — Quantitative ML Engine, Unsupervised Regimes & Deep Learning:** strictly causal features verified by automated anti-leakage sentinel tests, expanding *walk-forward* validation with *purge + embargo* gaps and a sealed two-year final test, promoting only models that beat both passive benchmarks and simple/regularized linear baselines net of real transaction costs.
+| Layer | Role in the Platform |
+|---|---|
+| **Pillar I — Fundamental, Sector & Macro Intelligence (*Point-in-Time*)** | Automated daily pipeline with blocking data-integrity gates and immutable dated snapshots. Horizon-separated multi-factor scoring (medium/long-term fundamentals vs. short-term swing), balance-sheet/valuation quality filters, corporate-event safeguards (upcoming earnings), and 5-pillar macroeconomic tracking (growth, labor, inflation, yield curve/real rates, USD/commodities) aligned with official publication lags. |
+| **Pillar II — Scientific Governance, Shadow Challengers & Real Cost Modeling** | Pre-signed experimental *gates* before every test and strict prohibition of retroactive modifications. Multi-style shadow challengers (value/quality, momentum, ETF rotation, macro-regime rotation) tracked strictly out-of-sample and accounted across **three always-separate cost views** (Gross, Net Spread/Slippage, Net Real Commissions with explicit FX conversion). |
+| **Pillar III — Quantitative ML Engine, Unsupervised Regimes & Deep Learning** | Strictly causal features verified by automated anti-leakage sentinel tests, expanding *walk-forward* validation with *purge + embargo* gaps, and a sealed two-year final test. Promotion is allowed only for models beating both passive benchmarks and simple/regularized linear baselines net of real transaction costs. |
+| **Output — Weekly *Paper Shadow* Log** | *Append-only* forward tracking on genuinely unseen future data, with aggregate public reporting and automated IP-leak auditing. |
 
 ---
 

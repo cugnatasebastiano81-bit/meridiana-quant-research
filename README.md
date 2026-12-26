@@ -10,17 +10,12 @@ Questo repository raccoglie esclusivamente **report metodologici, evidenze aggre
 
 ## Architettura Integrata a Tre Pilastri
 
-```mermaid
-flowchart LR
-    P1["Pilastro I: Intelligence Fondamentale,\nSettoriale & Macro Point-in-Time"] --> P2["Pilastro II: Governance a Gate,\nSistemi Challenger & 3 Viste Costi"]
-    P1 --> P3["Pilastro III: Motore ML / Regimi\nNon Supervisionati / Deep Learning GPU"]
-    P2 --> P3
-    P3 --> PS["Diario Settimanale Paper Shadow\n(Validazione Forward su Dati Nuovi)"]
-```
-
-- **Pilastro I — Intelligence Fondamentale, Settoriale e Macroeconomica (*Point-in-Time*):** pipeline giornaliera automatizzata con controlli bloccanti di integrità dati, archiviazione in snapshot immutabili datati, scoring multi-fattoriale separato per orizzonte (medio-lungo fondamentale vs breve swing), filtri di solidità patrimoniale/valutazione, salvaguardie su eventi societari (trimestrali imminenti) e lettura macroeconomica su 5 pilastri (crescita, lavoro, inflazione, tassi/curva, dollaro/materie) con ritardi di pubblicazione ufficiali.
-- **Pilastro II — Governance Scientifica, Laboratorio Challenger in Ombra e Modello Costi Reali:** protocollo a *gate* firmati prima di ogni sperimentazione, divieto assoluto di modifiche retroattive, portafogli sfidanti multi-stile (valore/qualità, slancio, rotazione fondi, rotazione su regimi economici) eseguiti in sola osservazione e valutazione su **tre viste costi sempre separate** (Lordo, Netto spread/slippage, Netto commissioni reali con cambio FX esplicito).
-- **Pilastro III — Motore Quantitativo ML, Regimi Non Supervisionati e Deep Learning:** feature strettamente causali verificate da test sentinella automatici anti-leakage, validazione *walk-forward* espansiva con blocchi *purge + embargo* e test finale sigillato biennale, selezione di modelli che devono battere sia benchmark passivi sia baseline semplici/lineari al netto dei costi reali.
+| Livello | Ruolo nella piattaforma |
+|---|---|
+| **Pilastro I — Intelligence Fondamentale, Settoriale & Macro (*Point-in-Time*)** | Pipeline giornaliera automatizzata con controlli bloccanti di integrità dati e snapshot immutabili datati. Scoring multi-fattoriale separato per orizzonte (medio-lungo fondamentale vs breve swing), filtri di solidità patrimoniale/valutazione, salvaguardie su eventi societari (trimestrali imminenti) e lettura macroeconomica su 5 pilastri (crescita, lavoro, inflazione, tassi/curva, dollaro/materie) con ritardi ufficiali di pubblicazione. |
+| **Pilastro II — Governance Scientifica, Challenger in Ombra & Costi Reali** | Protocollo a *gate* firmati prima di ogni sperimentazione e divieto assoluto di modifiche retroattive. Portafogli sfidanti multi-stile (valore/qualità, slancio, rotazione fondi, rotazione su regimi economici) eseguiti in sola osservazione e valutati su **tre viste costi sempre separate** (Lordo, Netto spread/slippage, Netto commissioni reali con cambio FX esplicito). |
+| **Pilastro III — Motore Quantitativo ML, Regimi Non Supervisionati & Deep Learning** | Feature strettamente causali verificate da test sentinella automatici anti-leakage, validazione *walk-forward* espansiva con blocchi *purge + embargo* e test finale sigillato biennale. Promozione consentita solo ai modelli che battono sia benchmark passivi sia baseline semplici/lineari al netto dei costi reali. |
+| **Output — Diario Settimanale *Paper Shadow*** | Registrazione *append-only* su dati futuri realmente inediti, con rendicontazione aggregata pubblica e verifica automatica anti-esposizione IP. |
 
 ---
 
