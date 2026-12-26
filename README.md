@@ -1,5 +1,7 @@
 # Meridiana Quant Research — Diario Pubblico di Ricerca Quantitativa
 
+> 🇮🇹 **Italiano** | 🇬🇧 **[English version](README.en.md)**
+
 > **Piattaforma integrata a tre pilastri per l'analisi fondamentale-macroeconomica, la validazione scientifica su costi reali e l'allocazione sistematica basata su Machine Learning, rilevamento di regimi non supervisionati e Deep Learning.**
 
 Questo repository raccoglie esclusivamente **report metodologici, evidenze aggregate fuori campione e aggiornamenti settimanali *paper shadow***. Per tutela della proprietà intellettuale, **il codice sorgente, le formule proprietarie, i set di feature, gli iperparametri e i segnali operativi pre-esecuzione restano strettamente privati**.

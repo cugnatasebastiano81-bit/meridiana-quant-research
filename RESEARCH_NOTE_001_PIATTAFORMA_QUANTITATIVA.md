@@ -1,5 +1,7 @@
 # Meridiana Quant Research — Note #001: Architettura Integrata, Metodologia Anti-Leakage ed Evidenze Out-of-Sample
 
+> 🇮🇹 **Italiano** | 🇬🇧 **[English version](RESEARCH_NOTE_001_QUANTITATIVE_PLATFORM_EN.md)**
+
 **Data pubblicazione:** 26 Dicembre 2026  
 **Stato programma:** Attivo — Avvio fase *Paper Shadow* settimanale *forward*  
 **Perimetro:** Ricerca quantitativa multi-asset su conto paper simulato (nessun capitale reale)

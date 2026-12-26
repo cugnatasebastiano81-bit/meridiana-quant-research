@@ -1,5 +1,7 @@
 # Meridiana Quant Research — Aggiornamento Settimanale AAAA-WXX
 
+> 🇮🇹 **Italiano** | 🇬🇧 **[English version](WEEKLY_UPDATE_TEMPLATE.en.md)**
+
 **Data riferimento dati:** AAAA-MM-GG  
 **Regime di mercato stimato (modello non supervisionato):** `[Espansivo / Normale | Transizione / Cautela | Difensivo / Stress]`  
 **Livello di esposizione aggregato (simulazione paper):** `XX%` *(nessun singolo titolo o peso operativo viene divulgato prima dell'esecuzione)*
