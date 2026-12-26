@@ -41,9 +41,26 @@ Simulated `$10,000` paper account (concentrated Long-Only allocation across a hi
 
 ---
 
+## Extended Validation: 2008 Crisis, Anti-Overfitting Audit & Governance Discipline
+
+To rule out the hypothesis that `2024–2026` results depended on a single favorable market cycle, the frozen configurations underwent **three independent audits** (full details in [Research Note #002](RESEARCH_NOTE_002_EXTENDED_VALIDATION_2008_AUDIT_RL_EN.md)):
+
+| Independent Verification | Key Evidence | Governance Outcome |
+|---|---|---|
+| **2008 Historical Stress Test (`2007–2015`, zero retuning)** | During the Lehman collapse (`-55.2%` equity benchmark, `-31.3%` `60/40`), the frozen Hybrid Portfolio limited losses to **`-7.4%`** (`Max DD 20.1%`) and closed the 9-year window at **`+119.5%`** vs. `+55.2%` benchmark. | **Historical validation passed** |
+| **Statistical Audit (`6y DSR` & `CSCV PBO`) + Multi-Asset Challenger (`28` instruments)** | `DSR` adjusted for `34` real trials: **`93.9%`** (Primary Champion) and **`92.6%`** (Multi-Asset Challenger, `PBO 30.1%` — low overfitting, stronger `2022` rate-shock defense). | **Parallel `2027+` tracking** |
+| **Level 3 — GPU *Reinforcement Learning* Overlay (`N=40`)** | Cut two-year sealed tail risk (`Max DD 4.27%`, Sharpe `+1.49`), yet remained below the multi-year OOF Sharpe hurdle (`5/7` gates). | **Not promoted** *(gate discipline)* |
+
+![2008 Financial Crisis and 2011 Historical Stress Test](charts/03_historical_crisis_2008_stress_test.png)
+
+![Statistical Anti-Overfitting Audit and Level 3 Governance](charts/04_statistical_audit_dsr_pbo_and_rl_discipline.png)
+
+---
+
 ## Documents & Weekly Log
 
-- **Full Research Note #001:** [RESEARCH_NOTE_001_QUANTITATIVE_PLATFORM_EN.md](RESEARCH_NOTE_001_QUANTITATIVE_PLATFORM_EN.md)
+- **Full Research Note #001 (Architecture & Two-Year Test):** [RESEARCH_NOTE_001_QUANTITATIVE_PLATFORM_EN.md](RESEARCH_NOTE_001_QUANTITATIVE_PLATFORM_EN.md)
+- **Full Research Note #002 (2008 Crisis, DSR/PBO Audit & Level 3 RL):** [RESEARCH_NOTE_002_EXTENDED_VALIDATION_2008_AUDIT_RL_EN.md](RESEARCH_NOTE_002_EXTENDED_VALIDATION_2008_AUDIT_RL_EN.md)
 - **Intellectual Property Notice:** [NOTICE.en.md](NOTICE.en.md)
 - **Weekly Update Template:** [WEEKLY_UPDATE_TEMPLATE.en.md](WEEKLY_UPDATE_TEMPLATE.en.md)
 - **Published Updates:**

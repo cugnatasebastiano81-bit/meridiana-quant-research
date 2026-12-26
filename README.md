@@ -41,9 +41,27 @@ Simulazione su conto paper da `10.000 $` (allocazione concentrata Long-Only su p
 
 ---
 
+## Validazione Estesa: Crisi 2008, Audit Anti-Overfitting & Disciplina di Governance
+
+Per escludere che i risultati `2024–2026` dipendano da un singolo ciclo di mercato favorevole, le configurazioni congelate sono state sottoposte a **tre verifiche indipendenti** (dettagli completi nella [Nota di Ricerca #002](RESEARCH_NOTE_002_VALIDAZIONE_ESTESA_2008_AUDIT_RL.md)):
+
+| Verifica Indipendente | Evidenza Principale | Esito Governance |
+|---|---|---|
+| **Stress Test Storico Crisi 2008 (`2007–2015`, zero tuning)** | Durante il crollo Lehman (`-55,2%` benchmark, `-31,3%` portafoglio `60/40`), il Portafoglio Ibrido congelato limita la perdita al **`-7,4%`** (`Max DD 20,1%`) e chiude i 9 anni a **`+119,5%`** vs `+55,2%` benchmark. | **Validazione storica superata** |
+| **Audit Statistico (`DSR` 6y & `CSCV PBO`) + Challenger Multi-Asset (`28` strumenti)** | `DSR` corretto per `34` trial reali: **`93,9%`** (Campione Primario) e **`92,6%`** (Challenger Multi-Asset, `PBO 30,1%` — basso overfitting, miglior tenuta nello shock tassi `2022`). | **Monitoraggio parallelo `2027+`** |
+| **Livello 3 — *Reinforcement Learning* su GPU (`N=40`)** | Taglia il rischio di coda sul test biennale (`Max DD 4,27%`, Sharpe `+1,49`), ma resta sotto l'asticella OOF pluriennale (`5/7` gate). | **Non promosso** *(disciplina gate)* |
+
+![Stress Test Storico Crisi 2008 e 2011](charts/03_historical_crisis_2008_stress_test.png)
+
+![Audit Statistico Anti-Overfitting e Governance Livello 3](charts/04_statistical_audit_dsr_pbo_and_rl_discipline.png)
+
+---
+
 ## Documenti e Diario Settimanale
 
-- **Relazione Completa #001:** [RESEARCH_NOTE_001_PIATTAFORMA_QUANTITATIVA.md](RESEARCH_NOTE_001_PIATTAFORMA_QUANTITATIVA.md)
+- **Relazione Completa #001 (Architettura & Test Biennale):** [RESEARCH_NOTE_001_PIATTAFORMA_QUANTITATIVA.md](RESEARCH_NOTE_001_PIATTAFORMA_QUANTITATIVA.md)
+- **Relazione Completa #002 (Crisi 2008, Audit DSR/PBO & Livello 3 RL):** [RESEARCH_NOTE_002_VALIDAZIONE_ESTESA_2008_AUDIT_RL.md](RESEARCH_NOTE_002_VALIDAZIONE_ESTESA_2008_AUDIT_RL.md)
+- **Avviso Proprietà Intellettuale:** [NOTICE.md](NOTICE.md)
 - **Template Aggiornamenti Settimanali:** [WEEKLY_UPDATE_TEMPLATE.md](WEEKLY_UPDATE_TEMPLATE.md)
 - **Aggiornamenti Pubblicati:**
   - [Settimana 2026-W52 — Inaugurazione Diario Paper Shadow & Milestone Fase 4B](updates/2026-W52.md)
